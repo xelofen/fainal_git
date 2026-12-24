@@ -46,3 +46,7 @@ mobile_info.show_color()
 mob_info.show_color()
 mobile_info.incomming_call()
 print(mobile_info._os)
+print("Hello word")
+a = 20
+b = 40
+print(a*b)
