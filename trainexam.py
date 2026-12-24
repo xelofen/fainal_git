@@ -50,3 +50,4 @@ print("Hello word")
 a = 20
 b = 40
 print(a*b)
+print("mu second push to GitHub")
