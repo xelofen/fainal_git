@@ -51,4 +51,4 @@ a = 20
 b = 40
 print(a*b)
 print("mu second push to GitHub")
-print("Hi baby")
+print("Image is disbale")
