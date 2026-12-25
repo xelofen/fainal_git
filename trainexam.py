@@ -51,3 +51,4 @@ a = 20
 b = 40
 print(a*b)
 print("mu second push to GitHub")
+print("Image style is enable")
